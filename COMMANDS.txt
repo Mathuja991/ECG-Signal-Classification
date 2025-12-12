@@ -1,0 +1,72 @@
+# STEP-BY-STEP COMMANDS TO RUN
+
+## You are here: D:\DL\backend with (venv) activated ✓
+
+## STEP 1: Install Dependencies
+pip install -r requirements.txt
+
+# This will install:
+# - FastAPI
+# - TensorFlow
+# - PostgreSQL drivers
+# - All other dependencies
+# (This may take 2-5 minutes)
+
+## STEP 2: Create .env file (if not already done)
+copy .env.example .env
+
+## STEP 3: Edit .env file
+# Open .env in notepad and update the database password:
+notepad .env
+
+# Change this line:
+# DATABASE_URL=postgresql://postgres:password@localhost:5432/ecg_hospital
+# Replace 'password' with your actual PostgreSQL password
+
+## STEP 4: Create Database Tables
+python -c "from database import Base, engine; Base.metadata.create_all(bind=engine)"
+
+## STEP 5: Create Admin User
+python
+
+# Then paste this in Python shell:
+from database import SessionLocal
+from db.models import User
+from auth import get_password_hash
+
+db = SessionLocal()
+admin = User(
+    email="admin@hospital.com",
+    username="admin",
+    hashed_password=get_password_hash("admin123"),
+    full_name="Admin User",
+    role="admin",
+    is_active=True,
+    is_sso_user=False
+)
+db.add(admin)
+db.commit()
+print("Admin user created! Username: admin, Password: admin123")
+db.close()
+exit()
+
+## STEP 6: Start Backend Server
+python main.py
+
+# You should see:
+# INFO:     Uvicorn running on http://0.0.0.0:8000
+# Keep this window open!
+
+## STEP 7: Open NEW Command Prompt for Frontend
+# In the new window:
+cd D:\DL\frontend
+npm install
+copy .env.local.example .env.local
+npm run dev
+
+# You should see:
+# ready started server on 0.0.0.0:3000
+
+## STEP 8: Open Browser
+# Go to: http://localhost:3000
+# Login: admin / admin123

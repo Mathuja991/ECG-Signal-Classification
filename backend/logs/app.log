@@ -1,0 +1,149 @@
+2025-12-11 16:46:31.008 | INFO     | models.ecg_classifier:load_model:32 - Loading model from ./models/ecg_cnn_lstm.h5
+2025-12-11 16:46:31.622 | INFO     | models.ecg_classifier:load_model:36 - Model loaded successfully
+2025-12-11 16:46:31.623 | INFO     | models.ecg_classifier:load_model:39 - Model input shape: (None, 300, 1)
+2025-12-11 16:46:31.623 | INFO     | models.ecg_classifier:load_model:40 - Model output shape: (None, 1)
+2025-12-11 16:46:31.652 | INFO     | models.ecg_classifier:preprocess_csv:59 - CSV shape: (1000, 4)
+2025-12-11 16:46:31.671 | INFO     | models.ecg_classifier:preprocess_csv:79 - Preprocessed data shape: (1, 1000, 3)
+2025-12-11 16:46:31.918 | ERROR    | models.ecg_classifier:predict:132 - Error during prediction: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "conv1d" is incompatible with the layer: expected axis -1 of input shape to have value 1, but received input with shape (1, 1000, 3)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 1000, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-12-11 16:46:31.918 | ERROR    | routes.ecg:analyze_ecg:163 - Error during ECG analysis: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "conv1d" is incompatible with the layer: expected axis -1 of input shape to have value 1, but received input with shape (1, 1000, 3)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 1000, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-12-11 16:50:07.890 | INFO     | models.ecg_classifier:preprocess_csv:59 - CSV shape: (1000, 4)
+2025-12-11 16:50:07.906 | INFO     | models.ecg_classifier:preprocess_csv:79 - Preprocessed data shape: (1, 1000, 3)
+2025-12-11 16:50:08.355 | ERROR    | models.ecg_classifier:predict:132 - Error during prediction: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "conv1d" is incompatible with the layer: expected axis -1 of input shape to have value 1, but received input with shape (1, 1000, 3)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 1000, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-12-11 16:50:08.356 | ERROR    | routes.ecg:analyze_ecg:163 - Error during ECG analysis: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "conv1d" is incompatible with the layer: expected axis -1 of input shape to have value 1, but received input with shape (1, 1000, 3)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 1000, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-12-11 16:53:43.884 | INFO     | models.ecg_classifier:load_model:32 - Loading model from ./models/ecg_cnn_lstm.h5
+2025-12-11 16:53:44.750 | INFO     | models.ecg_classifier:load_model:36 - Model loaded successfully
+2025-12-11 16:53:44.750 | INFO     | models.ecg_classifier:load_model:39 - Model input shape: (None, 300, 1)
+2025-12-11 16:53:44.751 | INFO     | models.ecg_classifier:load_model:40 - Model output shape: (None, 1)
+2025-12-11 16:53:45.391 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (1000, 4)
+2025-12-11 16:53:45.418 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (1000, 3)
+2025-12-11 16:53:45.419 | INFO     | models.ecg_classifier:preprocess_csv:76 - Averaging 3 leads into single channel
+2025-12-11 16:53:45.420 | INFO     | models.ecg_classifier:preprocess_csv:88 - Resampling from 1000 to 300 timesteps
+2025-12-11 16:53:45.434 | INFO     | models.ecg_classifier:preprocess_csv:98 - Final preprocessed shape: (1, 300, 1)
+2025-12-11 16:53:46.216 | ERROR    | models.ecg_classifier:predict:151 - Error during prediction: index 1 is out of bounds for axis 0 with size 1
+2025-12-11 16:53:46.216 | ERROR    | routes.ecg:analyze_ecg:163 - Error during ECG analysis: index 1 is out of bounds for axis 0 with size 1
+2025-12-11 17:30:30.604 | INFO     | models.ecg_classifier:load_model:32 - Loading model from ./models/ecg_cnn_lstm.h5
+2025-12-11 17:30:31.491 | INFO     | models.ecg_classifier:load_model:36 - Model loaded successfully
+2025-12-11 17:30:31.492 | INFO     | models.ecg_classifier:load_model:39 - Model input shape: (None, 300, 1)
+2025-12-11 17:30:31.492 | INFO     | models.ecg_classifier:load_model:40 - Model output shape: (None, 1)
+2025-12-11 17:30:31.692 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (1000, 4)
+2025-12-11 17:30:31.707 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (1000, 3)
+2025-12-11 17:30:31.707 | INFO     | models.ecg_classifier:preprocess_csv:76 - Averaging 3 leads into single channel
+2025-12-11 17:30:31.708 | INFO     | models.ecg_classifier:preprocess_csv:88 - Resampling from 1000 to 300 timesteps
+2025-12-11 17:30:31.714 | INFO     | models.ecg_classifier:preprocess_csv:98 - Final preprocessed shape: (1, 300, 1)
+2025-12-11 17:30:32.426 | INFO     | models.ecg_classifier:predict:166 - Prediction: Normal (confidence: 98.19%)
+2025-12-11 18:54:22.818 | INFO     | models.ecg_classifier:load_model:32 - Loading model from ./models/ecg_cnn_lstm.h5
+2025-12-11 18:54:24.699 | INFO     | models.ecg_classifier:load_model:36 - Model loaded successfully
+2025-12-11 18:54:24.700 | INFO     | models.ecg_classifier:load_model:39 - Model input shape: (None, 300, 1)
+2025-12-11 18:54:24.701 | INFO     | models.ecg_classifier:load_model:40 - Model output shape: (None, 1)
+2025-12-11 18:54:25.486 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (1000, 4)
+2025-12-11 18:54:25.532 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (1000, 3)
+2025-12-11 18:54:25.532 | INFO     | models.ecg_classifier:preprocess_csv:76 - Averaging 3 leads into single channel
+2025-12-11 18:54:25.535 | INFO     | models.ecg_classifier:preprocess_csv:88 - Resampling from 1000 to 300 timesteps
+2025-12-11 18:54:25.560 | INFO     | models.ecg_classifier:preprocess_csv:98 - Final preprocessed shape: (1, 300, 1)
+2025-12-11 18:54:27.091 | INFO     | models.ecg_classifier:predict:166 - Prediction: Normal (confidence: 98.19%)
+2025-12-11 22:33:02.116 | INFO     | models.ecg_classifier:load_model:32 - Loading model from ./models/ecg_cnn_lstm.h5
+2025-12-11 22:33:03.389 | INFO     | models.ecg_classifier:load_model:36 - Model loaded successfully
+2025-12-11 22:33:03.389 | INFO     | models.ecg_classifier:load_model:39 - Model input shape: (None, 300, 1)
+2025-12-11 22:33:03.390 | INFO     | models.ecg_classifier:load_model:40 - Model output shape: (None, 1)
+2025-12-11 22:33:03.874 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (300, 1)
+2025-12-11 22:33:03.890 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (300, 1)
+2025-12-11 22:33:03.896 | INFO     | models.ecg_classifier:preprocess_csv:98 - Final preprocessed shape: (1, 300, 1)
+2025-12-11 22:33:04.956 | INFO     | models.ecg_classifier:predict:166 - Prediction: Normal (confidence: 97.97%)
+2025-12-11 22:34:05.352 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (300, 1)
+2025-12-11 22:34:05.352 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (300, 1)
+2025-12-11 22:34:05.353 | INFO     | models.ecg_classifier:preprocess_csv:98 - Final preprocessed shape: (1, 300, 1)
+2025-12-11 22:34:05.501 | INFO     | models.ecg_classifier:predict:166 - Prediction: Normal (confidence: 97.93%)
+2025-12-11 23:46:00.878 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (300, 1)
+2025-12-11 23:46:00.898 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (300, 1)
+2025-12-11 23:46:00.911 | INFO     | models.ecg_classifier:preprocess_csv:98 - Final preprocessed shape: (1, 300, 1)
+2025-12-11 23:46:01.918 | INFO     | models.ecg_classifier:predict:166 - Prediction: Normal (confidence: 97.97%)
+2025-12-11 23:48:42.798 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (3000, 1)
+2025-12-11 23:48:42.799 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (3000, 1)
+2025-12-11 23:48:42.800 | INFO     | models.ecg_classifier:preprocess_csv:88 - Resampling from 3000 to 300 timesteps
+2025-12-11 23:48:42.860 | INFO     | models.ecg_classifier:preprocess_csv:98 - Final preprocessed shape: (1, 300, 1)
+2025-12-11 23:48:43.202 | INFO     | models.ecg_classifier:predict:166 - Prediction: Normal (confidence: 99.31%)
+2025-12-12 00:06:04.800 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (650000, 1)
+2025-12-12 00:06:04.816 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (650000, 1)
+2025-12-12 00:06:04.816 | INFO     | models.ecg_classifier:preprocess_csv:88 - Resampling from 650000 to 300 timesteps
+2025-12-12 00:06:04.907 | INFO     | models.ecg_classifier:preprocess_csv:98 - Final preprocessed shape: (1, 300, 1)
+2025-12-12 00:06:05.878 | INFO     | models.ecg_classifier:predict:166 - Prediction: Normal (confidence: 99.41%)
+2025-12-12 00:17:02.723 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (649999, 1)
+2025-12-12 00:17:02.729 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (649999, 1)
+2025-12-12 00:17:02.730 | INFO     | models.ecg_classifier:preprocess_csv:88 - Resampling from 649999 to 300 timesteps
+2025-12-12 00:17:03.186 | INFO     | models.ecg_classifier:preprocess_csv:98 - Final preprocessed shape: (1, 300, 1)
+2025-12-12 00:17:03.540 | INFO     | models.ecg_classifier:predict:166 - Prediction: Normal (confidence: 99.41%)
+2025-12-12 00:27:59.209 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (650000, 1)
+2025-12-12 00:27:59.223 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (650000, 1)
+2025-12-12 00:27:59.224 | INFO     | models.ecg_classifier:preprocess_csv:88 - Resampling from 650000 to 300 timesteps
+2025-12-12 00:27:59.349 | INFO     | models.ecg_classifier:preprocess_csv:98 - Final preprocessed shape: (1, 300, 1)
+2025-12-12 00:28:00.369 | INFO     | models.ecg_classifier:predict:166 - Prediction: Normal (confidence: 99.41%)
+2025-12-12 00:53:33.051 | INFO     | models.ecg_classifier:load_model:32 - Loading model from ./models/ecg_cnn_lstm.h5
+2025-12-12 00:53:34.027 | INFO     | models.ecg_classifier:load_model:36 - Model loaded successfully
+2025-12-12 00:53:34.028 | INFO     | models.ecg_classifier:load_model:39 - Model input shape: (None, 300, 1)
+2025-12-12 00:53:34.028 | INFO     | models.ecg_classifier:load_model:40 - Model output shape: (None, 1)
+2025-12-12 00:53:34.252 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (3000, 1)
+2025-12-12 00:53:34.261 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (3000, 1)
+2025-12-12 00:53:34.261 | INFO     | models.ecg_classifier:preprocess_csv:101 - Slicing window from index 1500 to 1800 (Total: 3000)
+2025-12-12 00:53:34.264 | INFO     | models.ecg_classifier:preprocess_csv:116 - Preprocessed stats: Mean=-0.0000, Std=1.0000, Min=-2.4401, Max=9.8878
+2025-12-12 00:53:34.266 | INFO     | models.ecg_classifier:preprocess_csv:117 - First 10 values: [-0.83159666 -0.29095537 -0.48513825 -0.47657168 -0.16387065 -0.33921056
+ -0.49486235 -0.12458604  0.07362419 -0.08426548]
+2025-12-12 00:53:34.266 | INFO     | models.ecg_classifier:preprocess_csv:119 - Final preprocessed shape: (1, 300, 1)
+2025-12-12 00:53:35.393 | INFO     | models.ecg_classifier:predict:151 - Raw model output: [[0.02061847]]
+2025-12-12 00:53:35.394 | INFO     | models.ecg_classifier:predict:152 - Prob Abnormal: 0.020618470385670662, Prob Normal: 0.9793815296143293
+2025-12-12 00:53:35.394 | INFO     | models.ecg_classifier:predict:194 - Prediction: Normal (confidence: 97.94%)
+2025-12-12 15:04:22.182 | INFO     | models.ecg_classifier:load_model:32 - Loading model from ./models/ecg_cnn_lstm.h5
+2025-12-12 15:04:23.352 | INFO     | models.ecg_classifier:load_model:36 - Model loaded successfully
+2025-12-12 15:04:23.352 | INFO     | models.ecg_classifier:load_model:39 - Model input shape: (None, 250, 1)
+2025-12-12 15:04:23.353 | INFO     | models.ecg_classifier:load_model:40 - Model output shape: (None, 1)
+2025-12-12 15:04:24.351 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (250, 1)
+2025-12-12 15:04:24.363 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (250, 1)
+2025-12-12 15:04:24.364 | INFO     | models.ecg_classifier:preprocess_csv:106 - Padding from 250 to 300 timesteps
+2025-12-12 15:04:24.371 | INFO     | models.ecg_classifier:preprocess_csv:116 - Preprocessed stats: Mean=-0.0000, Std=1.0000, Min=-1.8695, Max=2.5164
+2025-12-12 15:04:24.376 | INFO     | models.ecg_classifier:preprocess_csv:117 - First 10 values: [0.31615078 0.3031521  0.48901529 0.28444588 0.21072068 0.13589936
+ 0.25674101 0.37566306 0.36907433 0.42675664]
+2025-12-12 15:04:24.376 | INFO     | models.ecg_classifier:preprocess_csv:119 - Final preprocessed shape: (1, 300, 1)
+2025-12-12 15:04:25.362 | INFO     | models.ecg_classifier:predict:151 - Raw model output: [[0.8561409]]
+2025-12-12 15:04:25.362 | INFO     | models.ecg_classifier:predict:152 - Prob Abnormal: 0.8561409115791321, Prob Normal: 0.14385908842086792
+2025-12-12 15:04:25.364 | INFO     | models.ecg_classifier:predict:194 - Prediction: Abnormal (confidence: 85.61%)
+2025-12-12 15:06:16.132 | INFO     | models.ecg_classifier:preprocess_csv:62 - CSV shape: (250, 1)
+2025-12-12 15:06:16.133 | INFO     | models.ecg_classifier:preprocess_csv:72 - Data shape after removing time: (250, 1)
+2025-12-12 15:06:16.133 | INFO     | models.ecg_classifier:preprocess_csv:106 - Padding from 250 to 300 timesteps
+2025-12-12 15:06:16.133 | INFO     | models.ecg_classifier:preprocess_csv:116 - Preprocessed stats: Mean=-0.0000, Std=1.0000, Min=-1.8695, Max=2.5164
+2025-12-12 15:06:16.134 | INFO     | models.ecg_classifier:preprocess_csv:117 - First 10 values: [0.31615078 0.3031521  0.48901529 0.28444588 0.21072068 0.13589936
+ 0.25674101 0.37566306 0.36907433 0.42675664]
+2025-12-12 15:06:16.134 | INFO     | models.ecg_classifier:preprocess_csv:119 - Final preprocessed shape: (1, 300, 1)
+2025-12-12 15:06:16.265 | INFO     | models.ecg_classifier:predict:151 - Raw model output: [[0.8561409]]
+2025-12-12 15:06:16.266 | INFO     | models.ecg_classifier:predict:152 - Prob Abnormal: 0.8561409115791321, Prob Normal: 0.14385908842086792
+2025-12-12 15:06:16.266 | INFO     | models.ecg_classifier:predict:194 - Prediction: Abnormal (confidence: 85.61%)
